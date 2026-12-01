@@ -1,3 +1,4 @@
+
 name: Gitleaks Security Scan
 
 on:
@@ -20,4 +21,5 @@ jobs:
       - name: Run Gitleaks
         uses: gitleaks/gitleaks-action@v2
         env:
+          GITLEAKS_CONFIG: .gitleaks.toml
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
