@@ -1,0 +1,10 @@
+title = "Capstone Security Configuration"
+
+[extend]
+useDefault = true
+
+[[rules]]
+id = "capstone-fake-api-key"
+description = "Detect assignment test API key"
+regex = '''sk-proj-FAKETEST[a-zA-Z0-9]+'''
+keywords = ["sk-proj-FAKETEST"]
